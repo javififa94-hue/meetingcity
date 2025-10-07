@@ -1,0 +1,28 @@
+# --- FiveM / txAdmin runtime ---
+cache/
+logs/
+crashes/
+*.log
+
+# --- Credenciales / configuración privada ---
+server.cfg
+.env
+*.key
+*.pem
+
+# --- Bases de datos ---
+*.db
+*.sqlite
+*.sql
+
+# --- Node / Frontend ---
+node_modules/
+dist/
+build/
+
+# --- SO / IDE ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
